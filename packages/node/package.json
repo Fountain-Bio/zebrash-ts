@@ -43,7 +43,7 @@
     }
   },
   "dependencies": {
-    "@napi-rs/canvas": "1.1.0",
+    "@napi-rs/canvas": "1.2.1",
     "@zebrash/core": "1.0.5",
     "fflate": "^0.8.3"
   },
